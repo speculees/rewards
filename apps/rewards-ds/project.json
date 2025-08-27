@@ -15,12 +15,17 @@
         "polyfills": ["zone.js"],
         "tsConfig": "apps/rewards-ds/tsconfig.app.json",
         "inlineStyleLanguage": "scss",
-        "assets": [
-          {
-            "glob": "**/*",
-            "input": "apps/rewards-ds/public"
-          }
-        ],
+          "assets": [
+            {
+              "glob": "**/*",
+              "input": "apps/rewards-ds/public"
+            },
+            {
+              "glob": "*.css",
+              "input": "libs/tokens/dist",
+              "output": "themes"
+            }
+          ],
         "styles": [
           "apps/rewards-ds/src/styles.scss",
           "libs/tokens/dist/default.css"
