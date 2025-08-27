@@ -6,9 +6,9 @@ export type ButtonType = 'primary' | 'secondary' | 'white' | 'tertiary' | 'pill'
   selector: '[ruiAction]',
   host: {
     '[class.rui-action]': 'true',
-    '[class.rui-action--primary]': 'color === "primary"',
-    '[class.rui-action--secondary]': 'color === "secondary"',
-    '[class.rui-action--tertiary]': 'color === "tertiary"',
+    '[class.rui-action--primary]': 'type === "primary"',
+    '[class.rui-action--secondary]': 'type === "secondary"',
+    '[class.rui-action--tertiary]': 'type === "tertiary"',
     '[attr.disabled]': 'disabled || null',
   },
 })
