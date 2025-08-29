@@ -1,55 +1,78 @@
-import type { Meta, StoryObj } from '@storybook/angular';
-import { ButtonComponent, ButtonType  } from './button';
+import { Meta, StoryObj, moduleMetadata } from '@storybook/angular';
+import { ButtonComponent, IconButtonComponent, Color, Variant } from './button';
 
 // Define a type for Storybook args that extends the component inputs
 type ButtonStoryArgs = {
-  type: ButtonType;
+  color: Color;
+  variant: Variant;
   disabled: boolean;
   label: string;  // Storybook-only property for content
 };
 
 const meta: Meta<ButtonStoryArgs> = {
-  title: 'Components/Button',
-  component: ButtonComponent,
-  tags: ['autodocs'],
-  render: (args) => ({
-    props: {
-      type: args.type,
-      disabled: args.disabled
-    },
-    template: `
-      <button ruiButton [type]="type" [disabled]="disabled">
-        ${args.label}
-      </button>
-    `,
-  }),
+  title: 'Atoms/Button',
   args: {
+    color: 'primary',
+    variant: 'contained',
     disabled: false,
-    label: 'Button'
+    label: 'Action Button',
   },
   argTypes: {
+    color: {
+      control: 'radio',
+      options: ['primary', 'black', 'white'],
+    },
+    variant: {
+      control: 'radio',
+      options: ['contained', 'outlined', 'text'],
+    },
     disabled: {
       control: 'boolean',
-      description: 'Whether the button is disabled',
-    },
-    label: {
-      control: 'text',
-      description: 'Button text content (Storybook only)',
-      table: {
-        category: 'Storybook',
-      }
-    },
+    }
   },
+  decorators: [
+    moduleMetadata({
+      imports: [ButtonComponent, IconButtonComponent],
+    })
+  ],
+  tags: ['autodocs'],
 };
 
 export default meta;
 type Story = StoryObj<ButtonStoryArgs>;
 
-export const Default: Story = {
-  args: {
-    type: 'primary',
-    label: 'Primary Button'
-  },
+export const ActionButton: Story = {
+  render: (args) => ({
+    props: { args },
+    template: `
+      <button ruiButton
+        [color]="args.color"
+        [disabled]="args.disabled"
+        [variant]="args.variant">
+        ${args.label + ' ' + args.variant + ' ' + args.color}
+      </button>
+    `,
+  }),
+  parameters: {
+    design: {
+      type: 'figma',
+      url: 'https://www.figma.com/design/3gcrqy7MNDS7Zem1pxMWp5/Reward-Design-System-_DEVELOPMENT--Copy-?node-id=438-33424&t=85J6VXp1PvBaZCIt-0'
+    }
+  }
+};
+
+export const IconButton: Story = {
+  render: (args) => ({
+    props: { args },
+    template: `
+      <button ruiButtonIcon
+        [color]="args.color"
+        [disabled]="args.disabled"
+        [variant]="args.variant">
+        ${args.label}
+      </button>
+    `,
+  }),
   parameters: {
     design: {
       type: 'figma',

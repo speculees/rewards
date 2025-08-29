@@ -1,0 +1,23 @@
+.rui-button-icon {
+  display: flex;
+  padding: var(--size-spacing-400);
+  justify-content: center;
+  align-items: center;
+  gap: var(--sds-size-space-200);
+  border-radius: var(--size-radius-button-primary, 8px);
+  text-align: center;
+
+  // font
+  font-family: var(--typography-body-base-font-family, Inter);
+  font-size: var(--typography-body-base-font-size, 16px);
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+
+  cursor: pointer;
+
+  // Disabled state
+  &--disabled {
+    cursor: not-allowed;
+  }
+}

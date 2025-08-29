@@ -1,20 +1,30 @@
-import { booleanAttribute, Component, Directive, Input, ViewEncapsulation } from '@angular/core';
+import { Component, Directive, Input, ViewEncapsulation } from '@angular/core';
 
-export type ButtonType = 'primary' | 'secondary' | 'white' | 'tertiary' | 'pill' | 'icon';
+export type Variant = 'outlined' | 'contained' | 'text';
+export type Color = 'primary' | 'black' | 'white';
 
 @Directive({
-  selector: '[ruiAction]',
+  selector: '[ruiVariant]',
   host: {
-    '[class.rui-action]': 'true',
-    '[class.rui-action--primary]': 'type === "primary"',
-    '[class.rui-action--secondary]': 'type === "secondary"',
-    '[class.rui-action--tertiary]': 'type === "tertiary"',
-    '[attr.disabled]': 'disabled || null',
+    '[class.rui-variant--outlined]': 'variant === "outlined"',
+    '[class.rui-variant--contained]': 'variant === "contained"',
+    '[class.rui-variant--text]': 'variant === "text"',
   },
 })
-export class ActionDirective {
-  @Input() type: ButtonType = 'primary';
-  @Input({ transform: booleanAttribute }) disabled = false;
+export class VariantDirective {
+  @Input() variant: Variant = 'contained';
+}
+
+@Directive({
+  selector: '[ruiColor]',
+  host: {
+    '[class.rui-color--primary]': 'color === "primary"',
+    '[class.rui-color--black]': 'color === "black"',
+    '[class.rui-color--white]': 'color === "white"',
+  },
+})
+export class ColorDirective {
+  @Input() color: Color = 'primary';
 }
 
 @Component({
@@ -22,11 +32,31 @@ export class ActionDirective {
   template: '<ng-content></ng-content>',
   encapsulation: ViewEncapsulation.None,
   standalone: true,
-  styleUrl: './button.scss',
-  hostDirectives: [ActionDirective],
+  styleUrls: ['./button.scss', './color.scss', './variant.scss'],
+  hostDirectives: [
+    { directive: VariantDirective, inputs: ['variant'] },
+    { directive: ColorDirective, inputs: ['color'] }
+  ],
   host: {
     'class': 'rui-button',
   }
 })
 export class ButtonComponent {
+}
+
+@Component({
+  selector: '[ruiButtonIcon]',
+  template: '<ng-content></ng-content>',
+  encapsulation: ViewEncapsulation.None,
+  standalone: true,
+  styleUrls: ['./button-icon.scss', './color.scss', './variant.scss'],
+  hostDirectives: [
+    { directive: VariantDirective, inputs: ['variant'] },
+    { directive: ColorDirective, inputs: ['color'] }
+  ],
+  host: {'class': 'rui-button-icon'}
+})
+export class IconButtonComponent {
+  @Input() color: Color = 'primary';
+  @Input() variant: Variant = 'contained';
 }

@@ -1,0 +1,63 @@
+$primary: var(--light-color-primary, red);
+$black: var(--light-color-secondary, black);
+$white: var(--light-color-tertiary, white);
+
+.rui-color--primary {
+  &.rui-variant--text {
+    color: $primary;
+    background-color: transparent;
+    border-color: transparent;
+  }
+
+  &.rui-variant--contained {
+    color: $white;
+    background-color: $primary;
+    border-color: $primary;
+  }
+
+  &.rui-variant--outlined {
+    color: $primary;
+    background-color: transparent;
+    border-color: $primary;
+  }
+}
+
+.rui-color--black {
+  &.rui-variant--text {
+    color: $black;
+    background-color: transparent;
+    border-color: transparent;
+  }
+
+  &.rui-variant--contained {
+    color: $white;
+    background-color: $black;
+    border-color: $black;
+  }
+
+  &.rui-variant--outlined {
+    color: $black;
+    background-color: transparent;
+    border-color: $black;
+  }
+}
+
+.rui-color--white {
+  &.rui-variant--text {
+    color: $white;
+    background-color: transparent;
+    border-color: transparent;
+  }
+
+  &.rui-variant--contained {
+    color: $black;
+    background-color: $white;
+    border-color: $white;
+  }
+
+  &.rui-variant--outlined {
+    color: $white;
+    background-color: transparent;
+    border-color: $white;
+  }
+}

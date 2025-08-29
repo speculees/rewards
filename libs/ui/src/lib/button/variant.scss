@@ -1,0 +1,18 @@
+.rui-variant {
+  &--outlined {
+    border-radius: var(--size-radius-button-primary, 0.5rem);
+    border-style: solid;
+    border-width: 1px;
+  }
+
+  &--text {
+    border-style: solid;
+    border-width: 1px;
+  }
+
+  &--contained {
+    border-radius: var(--size-radius-button-primary, 0.5rem);
+    border-style: solid;
+    border-width: 1px;
+  }
+}
