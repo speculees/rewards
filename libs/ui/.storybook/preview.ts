@@ -4,7 +4,7 @@ const preview: Preview = {
   globalTypes: {
     brand: {
       description: 'Brand Theme',
-      defaultValue: 'reward',
+      defaultValue: 'default',
       toolbar: {
         title: 'Theme',
         icon: 'paintbrush',
