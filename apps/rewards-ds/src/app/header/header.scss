@@ -1,0 +1,24 @@
+:host {
+  header {
+    z-index: 1;
+    position: fixed;
+    display: flex;
+    width: calc(100% - 2rem);
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: #ff590bcc;
+    color: #fff;
+  }
+
+  h1 {
+    padding: 0;
+    margin: 0;
+    font-size: 2rem;
+    line-height: 1;
+  }
+
+  .header-offset {
+    height: 4rem;
+  }
+}

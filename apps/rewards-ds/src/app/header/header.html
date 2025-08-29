@@ -1,0 +1,13 @@
+<header>
+  <h1>Rewards Design System Demo App</h1>
+
+  <select
+    [ngModel]="themeService.selectedTheme.url"
+    (ngModelChange)="themeService.setTheme($event)">
+    <option *ngFor="let theme of themeService.themes" [value]="theme.url">
+      {{ theme.name }}
+    </option>
+  </select>
+</header>
+
+<div class="header-offset"></div>

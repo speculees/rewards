@@ -23,13 +23,10 @@
             {
               "glob": "*.css",
               "input": "libs/tokens/dist",
-              "output": "themes"
+              "output": "/"
             }
           ],
-        "styles": [
-          "apps/rewards-ds/src/styles.scss",
-          "libs/tokens/dist/default.css"
-        ]
+        "styles": ["apps/rewards-ds/src/styles.scss"]
       },
       "configurations": {
         "production": {
@@ -45,12 +42,24 @@
               "maximumError": "8kb"
             }
           ],
-          "outputHashing": "all"
+          "outputHashing": "all",
+          "fileReplacements": [
+            {
+              "replace": "apps/rewards-ds/src/environments/environment.ts",
+              "with": "apps/rewards-ds/src/environments/environment.prod.ts"
+            }
+          ]
         },
         "development": {
           "optimization": false,
           "extractLicenses": false,
-          "sourceMap": true
+          "sourceMap": true,
+          "fileReplacements": [
+            {
+              "replace": "apps/rewards-ds/src/environments/environment.ts",
+              "with": "apps/rewards-ds/src/environments/environment.dev.ts"
+            }
+          ]
         }
       },
       "defaultConfiguration": "production"
