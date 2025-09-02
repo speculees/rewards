@@ -1,9 +1,11 @@
-import { ChangeDetectionStrategy, Component, ElementRef, inject, ViewEncapsulation } from '@angular/core';
+import { ChangeDetectionStrategy, Component, ElementRef, inject, Input, ViewEncapsulation } from '@angular/core';
+
+export type InputVariant = 'primary' | 'secondary';
 
 @Component({
   selector: 'rui-input',
   template: '<ng-content></ng-content>',
-  styleUrl: './input.scss',
+  styleUrls: ['./input.scss'],
   encapsulation: ViewEncapsulation.None,
   changeDetection: ChangeDetectionStrategy.OnPush,
   standalone: true,
@@ -11,17 +13,14 @@ import { ChangeDetectionStrategy, Component, ElementRef, inject, ViewEncapsulati
     '[class.rui-input]': 'true',
     '[class.rui-input--focused]': 'focused',
     '[class.rui-input--disabled]': 'disabled',
+    '[class.rui-input--primary]': 'variant === "primary"',
+    '[class.rui-input--secondary]': 'variant === "secondary"',
   }
 })
 export class InputComponent {
-
   private el = inject(ElementRef);
 
-  get disabled() {
-    return this.el.nativeElement.querySelector('input').disabled;
-  }
-
-  get focused() {
-    return document.activeElement === this.el.nativeElement.querySelector('input');
-  }
+  @Input() variant: InputVariant = 'primary';
+  @Input() focused = false;
+  @Input() disabled = false; 
 }
