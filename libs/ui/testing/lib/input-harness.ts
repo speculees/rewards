@@ -1,7 +1,8 @@
 import { BaseHarnessFilters, ComponentHarness, HarnessPredicate } from '@angular/cdk/testing';
 
 type RuiInputHarnessFilter = BaseHarnessFilters & {
-  disabledInput: boolean
+  disabledInput?: boolean,
+  element?: 'input' | 'textarea'
 };
 
 export default class InputHarness extends ComponentHarness {
@@ -15,10 +16,17 @@ export default class InputHarness extends ComponentHarness {
         (harness) => harness
           .isInputDisabled()
           .then((value) => value === options.disabledInput)
+      )
+      .addOption(
+        'element',
+        options.element,
+        (harness) => harness
+          .input()
+          .then(async (input) => ((input as unknown as { element: HTMLElement }).element.tagName.toLowerCase() === options.element))
       );
   }
 
-  private input = this.locatorFor('input');
+  private input = this.locatorFor('input, textarea');
 
   isInputDisabled() {
     return this

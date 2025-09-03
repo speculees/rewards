@@ -21,20 +21,40 @@ describe('Input', () => {
     fixture.detectChanges();
   });
 
-  describe('ruiInput', () => {
+  describe('ruiInput (input)', () => {
     it('should be defined', async () => {
-      const ruiInput = await loader.getHarness(InputHarness);
+      const ruiInput = await loader.getHarness(InputHarness.with({ element: 'input' }));
       expect(ruiInput).toBeTruthy();
     });
 
     it('should set disabled', async () => {
       component.disabled = true;
-      const ruiInput = await loader.getHarness(InputHarness.with({ disabledInput: true }));
+      const ruiInput = await loader.getHarness(InputHarness.with({ disabledInput: true, element: 'input' }));
       expect(await ruiInput.isDisabled()).toBe(true);
     });
 
     it('should set focused', async () => {
-      const ruiInput = await loader.getHarness(InputHarness);
+      const ruiInput = await loader.getHarness(InputHarness.with({ element: 'input' }));
+      expect(await ruiInput.isFocused()).toBe(false);
+      await ruiInput.focusInput();
+      expect(await ruiInput.isFocused()).toBe(true);
+    });
+  });
+
+    describe('ruiInput (textarea)', () => {
+    it('should be defined', async () => {
+      const ruiInput = await loader.getHarness(InputHarness.with({ element: 'textarea' }));
+      expect(ruiInput).toBeTruthy();
+    });
+
+    it('should set disabled', async () => {
+      component.disabled = true;
+      const ruiInput = await loader.getHarness(InputHarness.with({ disabledInput: true, element: 'textarea' }));
+      expect(await ruiInput.isDisabled()).toBe(true);
+    });
+
+    it('should set focused', async () => {
+      const ruiInput = await loader.getHarness(InputHarness.with({ element: 'textarea' }));
       expect(await ruiInput.isFocused()).toBe(false);
       await ruiInput.focusInput();
       expect(await ruiInput.isFocused()).toBe(true);
@@ -45,6 +65,10 @@ describe('Input', () => {
     template: `
       <rui-input>
         <input [disabled]="disabled" />
+      </rui-input>
+
+      <rui-input>
+        <textarea [disabled]="disabled"></textarea>
       </rui-input>
     `,
     standalone: true,

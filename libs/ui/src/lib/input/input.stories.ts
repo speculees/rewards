@@ -1,5 +1,6 @@
 import { Meta, StoryObj, moduleMetadata } from '@storybook/angular';
 import { InputComponent, InputVariant } from './input';
+import { IconComponent } from '../icon/icon';
 
 type InputStoryArgs = {
   variant: InputVariant;
@@ -11,6 +12,7 @@ type InputStoryArgs = {
 
 const meta: Meta<InputStoryArgs> = {
   title: 'Atoms/Input',
+  component: InputComponent,
   args: {
     variant: 'primary',
     disabled: false,
@@ -37,9 +39,7 @@ const meta: Meta<InputStoryArgs> = {
     }
   },
   decorators: [
-    moduleMetadata({
-      imports: [InputComponent],
-    }),
+    moduleMetadata({ imports: [IconComponent] }),
   ],
   tags: ['autodocs'],
 };
@@ -52,39 +52,33 @@ export const InputField: Story = {
   render: (args) => ({
     props: { args },
     template: `
-      <rui-input 
-        [variant]="args.variant" 
-        [focused]="args.focused" 
-        [disabled]="args.disabled"
-      >
+      <rui-input [variant]="args.variant">
         <input
           type="text"
-          class="rui-input__field"
           [disabled]="args.disabled"
           [placeholder]="args.placeholder"
           [value]="args.value"
-          data-testid="input-field"
         />
       </rui-input>
     `,
   }),
+  parameters: {
+    design: {
+      type: 'figma',
+      url: 'https://www.figma.com/design/3gcrqy7MNDS7Zem1pxMWp5/Reward-Design-System-_DEVELOPMENT--Copy-?node-id=422-31679&m=dev'
+    }
+  }
 };
 
 export const TextareaField: Story = {
   render: (args) => ({
     props: { args },
     template: `
-      <rui-input 
-        [variant]="args.variant" 
-        [focused]="args.focused" 
-        [disabled]="args.disabled"
-      >
+      <rui-input [variant]="args.variant">
         <textarea
-          class="rui-input__field"
           [disabled]="args.disabled"
           [placeholder]="args.placeholder"
           [value]="args.value"
-          data-testid="textarea-field"
         ></textarea>
       </rui-input>
     `,
@@ -95,24 +89,13 @@ export const InputWithIcon: Story = {
   render: (args) => ({
     props: { args },
     template: `
-      <rui-input 
-        [variant]="args.variant" 
-        [focused]="args.focused" 
-        [disabled]="args.disabled"
-      >
+      <rui-input [variant]="args.variant">
         <input
-          type="text"
-          class="rui-input__field"
           [disabled]="args.disabled"
           [placeholder]="args.placeholder"
           [value]="args.value"
-          data-testid="input-field"
         />
-        <span ruiIcon>
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
-            <path d="M2.92773 17.0711L17.0699 2.92896M2.92773 2.92915L17.0699 17.0713" stroke="#808080" stroke-width="1.5" stroke-linecap="round"/>
-          </svg>
-        </span>
+        <span ruiIcon></span>
       </rui-input>
     `,
   }),

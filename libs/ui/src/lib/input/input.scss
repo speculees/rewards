@@ -1,82 +1,72 @@
 .rui-input {
-  display: flex;
-  align-items: center; 
+  display: inline-flex;
+  align-items: center;
   box-sizing: border-box;
-  width: 320px;
-  padding: var(--size-spacing-200, 8px) var(--size-spacing-400, 16px);
-  border-radius: var(--size-radius-base, 8px);
-  cursor: text;
+  border-radius: var(--size-radius-base, 0.5rem);
   border: 1px solid;
-  gap: var(--size-spacing-200, 8px); 
+  gap: var(--size-spacing-200, 0.5rem);
+  width: 320px;
+
+  // font
+  /* body/base */
+  font-family: var(--typography-body-base-font-family, Inter);
+  font-size: var(--typography-body-base-font-size, 16px);
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: var(--typography-body-base-letter-spacing, 0);
 
   input,
   textarea {
-    flex-grow: 1; 
-    width: 100%; 
+    font: inherit;
+    flex: 1;
     padding: 0;
-    margin: 0;
     border: none;
     outline: none;
     background: transparent;
-    resize: none;
-    font: inherit;
-    color: var(--colour-text-on-form-active, #1a1a1a);
-  }
+    min-height: 2.5rem;
+    color: var(--colour-text-on-form-active, #1A1A1A);
 
-  
-  [ruiIcon] {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0; 
-    cursor: pointer;
-    
-   
-    svg {
-      width: 20px;
-      height: 20px;
+    &::placeholder {
+      color: var(--colour-text-on-form-default, #808080);
     }
   }
+}
 
-    &.rui-input--primary {
-    background-color: var(--colour-surface-form-field, #f2f2f8);
-    border: 1px solid var(--colour-neutral-200, #cccccc);
-  }
+.rui-input--primary {
+  background-color: var(--colour-surface-form-field, #f2f2f8);
+  border-color: var(--colour-border-form-field, #CCC);
+}
 
-  &.rui-input--secondary {
-    background-color: var(--colour-surface-base-primary, #ffffff);
-    border-color: var(--colour-border-form-field, #d6c9df);
-  }
-  &.rui-input--focused,
-  &:focus-within {
-    border-color: var(--colour-border-action-default, #482064);
-  }
+.rui-input--secondary {
+  background-color: var(--colour-surface-base-primary, #ffffff);
+  border-color: var(--colour-border-form-field, #d6c9df);
+}
 
-  &.rui-input--disabled {
-    background-color: var(--colour-surface-action-inactive, #cccccc);
-    border-color: var(--colour-border-action-inactive, #b2b2b2);
+.rui-input--focused {
+  outline: 1px solid var(--colour-border-action-default, #482064);
+}
+
+.rui-input--disabled {
+  background-color: var(--colour-surface-action-inactive, #cccccc);
+  border-color: var(--colour-border-action-inactive, #b2b2b2);
+  cursor: not-allowed;
+
+  input,
+  textarea {
+    color: var(--colour-text-on-action-inactive, #4d4d4d);
     cursor: not-allowed;
 
-    input, 
-    textarea {
-      color: var(--colour-text-on-action-inactive, #4d4d4d);
-      cursor: not-allowed;
-      
-      &::placeholder {
-        color: var(--colour-text-on-form-default, #808080);
-      }
+    &::placeholder {
+      color: var(--colour-text-on-form-default, #808080);
     }
   }
+}
 
-  &:has(input) {
-    height: 56px;
-    align-items: center;
-  }
+.rui-input:has(input) {
+  padding: var(--size-spacing-200, 0.5rem) var(--size-spacing-400, 1rem);
+}
 
-  &:has(textarea) {
-    height: 224px;
-    align-items: flex-start;
-    padding-top: var(--size-spacing-300, 12px);
-    padding-bottom: var(--size-spacing-300, 12px);
-  }
+.rui-input textarea {
+  padding: calc(var(--size-spacing-400, 1rem) + .16rem) var(--size-spacing-400, 1rem) var(--size-spacing-200, 0.5rem);
 }
