@@ -1,4 +1,7 @@
-import { ChangeDetectionStrategy, Component, ElementRef, inject, ViewEncapsulation } from '@angular/core';
+import { AfterContentInit, ChangeDetectionStrategy, Component, ElementRef, inject, Input, OnDestroy, ViewEncapsulation } from '@angular/core';
+import { fromEvent, merge, Subscription, tap } from 'rxjs';
+
+export type InputVariant = 'primary' | 'secondary';
 
 @Component({
   selector: 'rui-input',
@@ -8,20 +11,36 @@ import { ChangeDetectionStrategy, Component, ElementRef, inject, ViewEncapsulati
   changeDetection: ChangeDetectionStrategy.OnPush,
   standalone: true,
   host: {
-    '[class.rui-input]': 'true',
-    '[class.rui-input--focused]': 'focused',
-    '[class.rui-input--disabled]': 'disabled',
+    'class': 'rui-input',
+    '[class.rui-input--focused]': '_focused',
+    '[class.rui-input--disabled]': '_input?.disabled',
+    '[class.rui-input--primary]': 'variant === "primary"',
+    '[class.rui-input--secondary]': 'variant === "secondary"',
   }
 })
-export class InputComponent {
-
+export class InputComponent implements AfterContentInit, OnDestroy {
   private el = inject(ElementRef);
+  private subscription = new Subscription();
 
-  get disabled() {
-    return this.el.nativeElement.querySelector('input').disabled;
+  @Input() variant: InputVariant = 'primary';
+
+  _focused = false;
+  _input?: HTMLInputElement | HTMLTextAreaElement;
+
+  ngAfterContentInit(): void {
+    this._input = this.el?.nativeElement.querySelector('input, textarea');
+
+    if (!this._input) return;
+
+    const subscription = merge(
+      fromEvent(this._input, 'focus').pipe(tap(() => this._focused = true)),
+      fromEvent(this._input, 'blur').pipe(tap(() => this._focused = false)),
+    ).subscribe();
+
+    this.subscription.add(subscription);
   }
 
-  get focused() {
-    return document.activeElement === this.el.nativeElement.querySelector('input');
+  ngOnDestroy(): void {
+    this.subscription.unsubscribe();
   }
 }
