@@ -4,7 +4,10 @@ export type InputVariant = 'primary' | 'secondary';
 
 @Component({
   selector: 'rui-input',
-  template: '<ng-content></ng-content>',
+  template: `
+    <ng-content select="input, textarea"></ng-content>
+    <ng-content select="[ruiIcon]"></ng-content>
+  `,
   styleUrls: ['./input.scss'],
   encapsulation: ViewEncapsulation.None,
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -22,5 +25,5 @@ export class InputComponent {
 
   @Input() variant: InputVariant = 'primary';
   @Input() focused = false;
-  @Input() disabled = false; 
+  @Input() disabled = false;
 }

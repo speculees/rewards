@@ -1,16 +1,18 @@
-
-  .rui-input {
+.rui-input {
   display: flex;
+  align-items: center; 
   box-sizing: border-box;
   width: 320px;
   padding: var(--size-spacing-200, 8px) var(--size-spacing-400, 16px);
   border-radius: var(--size-radius-base, 8px);
   cursor: text;
   border: 1px solid;
+  gap: var(--size-spacing-200, 8px); 
 
   input,
   textarea {
-    width: 100%;
+    flex-grow: 1; 
+    width: 100%; 
     padding: 0;
     margin: 0;
     border: none;
@@ -21,7 +23,22 @@
     color: var(--colour-text-on-form-active, #1a1a1a);
   }
 
-  &.rui-input--primary {
+  
+  [ruiIcon] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0; 
+    cursor: pointer;
+    
+   
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+    &.rui-input--primary {
     background-color: var(--colour-surface-form-field, #f2f2f8);
     border: 1px solid var(--colour-neutral-200, #cccccc);
   }
