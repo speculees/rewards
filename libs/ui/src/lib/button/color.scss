@@ -1,63 +1,124 @@
-$primary: var(--light-color-primary, red);
-$black: var(--light-color-secondary, black);
-$white: var(--light-color-tertiary, white);
+$backgrounds: (
+  primary: var(--colour-surface-action-default),
+  black: var(--colour-surface-action-hover-pressed),
+  white: var(--colour-neutral-white),
+  disabled: var(--colour-surface-action-inactive),
+);
+
+$foregrounds: (
+  primary: var(--colour-surface-action-default),
+  black: var(--colour-surface-action-hover-pressed),
+  white: var(--colour-text-on-action-default),
+  disabled: var(--colour-surface-action-inactive),
+);
+
+$borders: (
+  primary: var(--colour-border-action-default),
+  black: var(--colour-border-action-hover-pressed),
+  white: var(--colour-border-base-primary),
+  disabled: var(--colour-border-action-inactive),
+);
+
+@function bg($key) {
+  @return map-get($backgrounds, $key);
+}
+
+@function fg($key) {
+  @return map-get($foregrounds, $key);
+}
+
+@function border($key) {
+  @return map-get($borders, $key);
+}
+
+@mixin disabled-variant-styles {
+  &.rui-variant--contained {
+    color: fg(white);
+    background-color: bg(disabled);
+    border-color: bg(disabled);
+  }
+
+  &.rui-variant--outlined {
+    color: fg(disabled);
+    background-color: transparent;
+    border-color: border(disabled);
+  }
+
+  &.rui-variant--text {
+    color: fg(disabled);
+    background-color: transparent;
+    border-color: transparent;
+  }
+}
 
 .rui-color--primary {
   &.rui-variant--text {
-    color: $primary;
+    color: fg(primary);
     background-color: transparent;
     border-color: transparent;
   }
 
   &.rui-variant--contained {
-    color: $white;
-    background-color: $primary;
-    border-color: $primary;
+    color: fg(white);
+    background-color: bg(primary);
+    border-color: bg(primary);
   }
 
   &.rui-variant--outlined {
-    color: $primary;
+    color: fg(primary);
     background-color: transparent;
-    border-color: $primary;
+    border-color: border(primary);
+  }
+
+  &:disabled {
+    @include disabled-variant-styles;
   }
 }
 
 .rui-color--black {
   &.rui-variant--text {
-    color: $black;
+    color: fg(black);
     background-color: transparent;
     border-color: transparent;
   }
 
   &.rui-variant--contained {
-    color: $white;
-    background-color: $black;
-    border-color: $black;
+    color: fg(white);
+    background-color: bg(black);
+    border-color: border(black);
   }
 
   &.rui-variant--outlined {
-    color: $black;
+    color: fg(black);
     background-color: transparent;
-    border-color: $black;
+    border-color: border(black);
+  }
+
+  &:disabled {
+    @include disabled-variant-styles;
   }
 }
 
 .rui-color--white {
   &.rui-variant--text {
-    color: $white;
+    color: fg(white);
     background-color: transparent;
     border-color: transparent;
   }
 
   &.rui-variant--contained {
-    color: $black;
-    background-color: $white;
-    border-color: $white;
+    color: fg(black);
+    background-color: bg(white);
+    border-color: border(white);
   }
 
   &.rui-variant--outlined {
-    color: $white;
+    color: fg(white);
     background-color: transparent;
-    border-color: $white;
+    border-color: border(white);
+  }
+
+  &:disabled {
+    @include disabled-variant-styles;
   }
 }
