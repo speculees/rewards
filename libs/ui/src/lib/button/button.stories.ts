@@ -1,5 +1,6 @@
 import { Meta, StoryObj, moduleMetadata } from '@storybook/angular';
 import { ButtonComponent, IconButtonComponent, Color, Variant } from './button';
+import { IconComponent } from '../icon/icon';
 
 // Define a type for Storybook args that extends the component inputs
 type ButtonStoryArgs = {
@@ -11,11 +12,12 @@ type ButtonStoryArgs = {
 
 const meta: Meta<ButtonStoryArgs> = {
   title: 'Atoms/Button',
+  component: ButtonComponent,
   args: {
     color: 'primary',
     variant: 'contained',
     disabled: false,
-    label: 'Action Button',
+    label: 'Action',
   },
   argTypes: {
     color: {
@@ -32,7 +34,7 @@ const meta: Meta<ButtonStoryArgs> = {
   },
   decorators: [
     moduleMetadata({
-      imports: [ButtonComponent, IconButtonComponent],
+      imports: [IconButtonComponent, IconComponent],
     })
   ],
   tags: ['autodocs'],
@@ -49,7 +51,9 @@ export const ActionButton: Story = {
         [color]="args.color"
         [disabled]="args.disabled"
         [variant]="args.variant">
-        ${args.label + ' ' + args.variant + ' ' + args.color}
+        <span ruiIcon></span>
+        ${args.label}
+        <span ruiIcon></span>
       </button>
     `,
   }),

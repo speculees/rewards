@@ -1,124 +1,82 @@
-$backgrounds: (
-  primary: var(--colour-surface-action-default),
-  black: var(--colour-surface-action-hover-pressed),
-  white: var(--colour-neutral-white),
-  disabled: var(--colour-surface-action-inactive),
-);
+@mixin rui-color($fg, $hfg, $bg, $hbg, $bd, $hbd) {
+  &.rui-variant--text {
+    color: $bg;
+    background-color: transparent;
+    border-color: transparent;
 
-$foregrounds: (
-  primary: var(--colour-surface-action-default),
-  black: var(--colour-surface-action-hover-pressed),
-  white: var(--colour-text-on-action-default),
-  disabled: var(--colour-surface-action-inactive),
-);
+    &:hover {
+      color: $hbg;
+    }
+  }
 
-$borders: (
-  primary: var(--colour-border-action-default),
-  black: var(--colour-border-action-hover-pressed),
-  white: var(--colour-border-base-primary),
-  disabled: var(--colour-border-action-inactive),
-);
-
-@function bg($key) {
-  @return map-get($backgrounds, $key);
-}
-
-@function fg($key) {
-  @return map-get($foregrounds, $key);
-}
-
-@function border($key) {
-  @return map-get($borders, $key);
-}
-
-@mixin disabled-variant-styles {
   &.rui-variant--contained {
-    color: fg(white);
-    background-color: bg(disabled);
-    border-color: bg(disabled);
+    color: $fg;
+    background-color: $bg;
+    border-color: $bd;
+
+    &:hover {
+      color: $hfg;
+      background-color: $hbg;
+      border-color: $hbd;
+    }
   }
 
   &.rui-variant--outlined {
-    color: fg(disabled);
+    color: $bg;
     background-color: transparent;
-    border-color: border(disabled);
-  }
+    border-color: $bd;
 
-  &.rui-variant--text {
-    color: fg(disabled);
-    background-color: transparent;
-    border-color: transparent;
+    &:hover {
+      color: $hbg;
+      border-color: $hbd;
+    }
   }
 }
 
 .rui-color--primary {
-  &.rui-variant--text {
-    color: fg(primary);
-    background-color: transparent;
-    border-color: transparent;
-  }
-
-  &.rui-variant--contained {
-    color: fg(white);
-    background-color: bg(primary);
-    border-color: bg(primary);
-  }
-
-  &.rui-variant--outlined {
-    color: fg(primary);
-    background-color: transparent;
-    border-color: border(primary);
-  }
-
-  &:disabled {
-    @include disabled-variant-styles;
-  }
+  @include rui-color(
+    var(--Colours-buttons-primary-text-active, #FFF),
+    var(--Colours-buttons-primary-text-active, #FFF),
+    var(--Colours-buttons-primary-default, #0080F0),
+    var(--Colours-buttons-primary-hover-pressed, #5DB0EF),
+    var(--Colours-buttons-primary-default, #0080F0),
+    var(--Colours-buttons-primary-hover-pressed, #5DB0EF),
+  );
 }
 
 .rui-color--black {
-  &.rui-variant--text {
-    color: fg(black);
-    background-color: transparent;
-    border-color: transparent;
-  }
-
-  &.rui-variant--contained {
-    color: fg(white);
-    background-color: bg(black);
-    border-color: border(black);
-  }
-
-  &.rui-variant--outlined {
-    color: fg(black);
-    background-color: transparent;
-    border-color: border(black);
-  }
-
-  &:disabled {
-    @include disabled-variant-styles;
-  }
+  @include rui-color(
+    var(--Colours-buttons-primary-white, #FFF),
+    var(--Colours-buttons-primary-white, #FFF),
+    var(--Colour-black, #000),
+    var(--Colour-black, #000),
+    var(--Colour-black, #000),
+    var(--Colour-black, #000),
+  );
 }
 
 .rui-color--white {
-  &.rui-variant--text {
-    color: fg(white);
-    background-color: transparent;
-    border-color: transparent;
-  }
+  @include rui-color(
+    var(--Colour-black, #000),
+    var(--Colour-black, #000),
+    var(--Colours-buttons-primary-white, #FFF),
+    var(--Colours-buttons-primary-white, #FFF),
+    var(--Colours-buttons-primary-white, #FFF),
+    var(--Colours-buttons-primary-white, #FFF),
+  );
+}
 
-  &.rui-variant--contained {
-    color: fg(black);
-    background-color: bg(white);
-    border-color: border(white);
-  }
+.rui-color--primary[disabled],
+.rui-color--black[disabled],
+.rui-color--white[disabled] {
+  cursor: not-allowed;
 
-  &.rui-variant--outlined {
-    color: fg(white);
-    background-color: transparent;
-    border-color: border(white);
-  }
-
-  &:disabled {
-    @include disabled-variant-styles;
-  }
+  @include rui-color(
+    var(--Colours-buttons-primary-text-disabled, #858585),
+    var(--Colours-buttons-primary-text-disabled, #858585),
+    var(--Colours-buttons-primary-disabled, #C8C7C1),
+    var(--Colours-buttons-primary-disabled, #C8C7C1),
+    var(--Colours-buttons-primary-disabled, #C8C7C1),
+    var(--Colours-buttons-primary-disabled, #C8C7C1),
+  );
 }

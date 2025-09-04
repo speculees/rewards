@@ -22,7 +22,7 @@ export default class InputHarness extends ComponentHarness {
         options.element,
         (harness) => harness
           .input()
-          .then(async (input) => ((input as unknown as { element: HTMLElement }).element.tagName.toLowerCase() === options.element))
+          .then((input) => ((input as unknown as { element: HTMLElement }).element.tagName.toLowerCase() === options.element))
       );
   }
 

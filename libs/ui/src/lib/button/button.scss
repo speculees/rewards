@@ -4,13 +4,13 @@
   padding: var(--size-spacing-400) var(--size-spacing-800);
   justify-content: center;
   align-items: center;
-  gap: var(--sds-size-space-200);
-  border-radius: var(--size-radius-button-primary, 8px);
+  gap: var(--Spacing-spacing-md, .5rem);
+  border-radius: var(--size-radius-button-primary, 0.5rem);
   text-align: center;
 
   // font
   font-family: var(--typography-body-base-font-family, Inter);
-  font-size: var(--typography-body-base-font-size, 16px);
+  font-size: var(--typography-body-base-font-size, 1rem);
   font-style: normal;
   font-weight: 400;
   line-height: normal;
