@@ -1,10 +1,11 @@
-import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, ViewEncapsulation } from '@angular/core';
 
 @Component({
-  selector: '[ruiIcon]',
-  imports: [CommonModule],
-  templateUrl: './icon.html',
+  selector: 'rui-icon, [ruiIcon]',
   styleUrl: './icon.scss',
+  template: `<i class="icon icon-youtube"></i>`,
+  encapsulation: ViewEncapsulation.None,
+  standalone: true,
+  host: { class: 'rui-icon' },
 })
 export class IconComponent {}
