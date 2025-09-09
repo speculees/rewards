@@ -1,0 +1,19 @@
+
+.rui-divider {
+    box-sizing: border-box;
+    border: 0; 
+    border-style: solid;
+    border-color: var(--colour-neutral-200, #cccccc);
+  
+    display: block;
+    width: 100%;
+    border-top-width: var(--size-stroke-border-100, 1px);
+  }
+  
+  .rui-divider.rui-divider--vertical {
+    width: auto; 
+    align-self: stretch; 
+    
+    border-top-width: 0;
+    border-left-width: var(--size-stroke-border-100, 1px);
+  }
