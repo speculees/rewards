@@ -1,4 +1,19 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap';
+
+@font-face {
+    font-family: "RN House Sans";
+    src: url("https://db.onlinewebfonts.com/t/1db6e03026d3742e6cd094584490313b.eot");
+    src: url("https://db.onlinewebfonts.com/t/1db6e03026d3742e6cd094584490313b.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/1db6e03026d3742e6cd094584490313b.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/1db6e03026d3742e6cd094584490313b.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/1db6e03026d3742e6cd094584490313b.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/1db6e03026d3742e6cd094584490313b.svg#RN House Sans W01 Regular")format("svg");
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: var(--global-font-size-base);
+}
 
 html, body { height: 100%; }
 body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
