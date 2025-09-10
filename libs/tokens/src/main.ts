@@ -33,7 +33,11 @@ const promises = themes.map((theme) => {
       web: {
         transformGroup: "css",
         buildPath: "dist/",
-        files: [{ destination, format: "css/variables" }]
+        files: [{
+          destination,
+          format: "css/variables",
+          filter: (token) => token.name.startsWith('_')
+        }],
       }
     }
   });

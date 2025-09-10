@@ -11,9 +11,8 @@
     "id": "natwest",
     "name": "Natwest",
     "selectedTokenSets": {
-      "modes/natwest": "enabled",
       "_brand-natwest/Mode 1": "source",
-      "_brand-default/Mode 1": "source"
+      "modes/natwest": "enabled"
     }
   }
 ]
