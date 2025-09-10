@@ -22,7 +22,7 @@ const meta: Meta<ButtonStoryArgs> = {
   argTypes: {
     color: {
       control: 'radio',
-      options: ['primary', 'black', 'white'],
+      options: ['primary', 'inverted'],
     },
     variant: {
       control: 'radio',

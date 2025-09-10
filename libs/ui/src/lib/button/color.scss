@@ -12,12 +12,12 @@
   &.rui-variant--contained {
     color: $fg;
     background-color: $bg;
-    border-color: $bd;
+    border-color: $bg;
 
     &:hover {
       color: $hfg;
       background-color: $hbg;
-      border-color: $hbd;
+      border-color: $hbg;
     }
   }
 
@@ -35,48 +35,36 @@
 
 .rui-color--primary {
   @include rui-color(
-    var(--Colours-buttons-primary-text-active, #FFF),
-    var(--Colours-buttons-primary-text-active, #FFF),
-    var(--Colours-buttons-primary-default, #0080F0),
-    var(--Colours-buttons-primary-hover-pressed, #5DB0EF),
-    var(--Colours-buttons-primary-default, #0080F0),
-    var(--Colours-buttons-primary-hover-pressed, #5DB0EF),
+    var(--colour-text-on-action-default, #FFF),
+    var(--colour-text-on-action-default, #FFF),
+    var(--colour-surface-action-default, #006ADB),
+    var(--colour-surface-action-hover-pressed, #00254D),
+    var(--colour-border-action-default, #006ADB),
+    var(--colour-border-action-hover-pressed, #00254D)
   );
 }
 
-.rui-color--black {
+.rui-color--inverted {
   @include rui-color(
-    var(--Colours-buttons-primary-white, #FFF),
-    var(--Colours-buttons-primary-white, #FFF),
-    var(--Colour-black, #000),
-    var(--Colour-black, #000),
-    var(--Colour-black, #000),
-    var(--Colour-black, #000),
-  );
-}
-
-.rui-color--white {
-  @include rui-color(
-    var(--Colour-black, #000),
-    var(--Colour-black, #000),
-    var(--Colours-buttons-primary-white, #FFF),
-    var(--Colours-buttons-primary-white, #FFF),
-    var(--Colours-buttons-primary-white, #FFF),
-    var(--Colours-buttons-primary-white, #FFF),
+    var(--colour-surface-action-default, #006ADB),
+    var(--colour-surface-action-default, #006ADB),
+    var(--colour-text-on-action-default, #FFF),
+    var(--colour-text-on-action-default, #FFF),
+    var(--colour-text-on-action-default, #FFF),
+    var(--colour-text-on-action-default, #FFF),
   );
 }
 
 .rui-color--primary[disabled],
-.rui-color--black[disabled],
-.rui-color--white[disabled] {
+.rui-color--inverted[disabled] {
   cursor: not-allowed;
 
   @include rui-color(
-    var(--Colours-buttons-primary-text-disabled, #858585),
-    var(--Colours-buttons-primary-text-disabled, #858585),
-    var(--Colours-buttons-primary-disabled, #C8C7C1),
-    var(--Colours-buttons-primary-disabled, #C8C7C1),
-    var(--Colours-buttons-primary-disabled, #C8C7C1),
-    var(--Colours-buttons-primary-disabled, #C8C7C1),
+    var(--colour-text-on-action-inactive, #FFF),
+    var(--colour-text-on-action-inactive, #FFF),
+    var(--colour-surface-action-inactive, #E5E5E5),
+    var(--colour-surface-action-inactive, #E5E5E5),
+    var(--colour-border-action-inactive, #B2B2B2),
+    var(--colour-border-action-inactive, #B2B2B2),
   );
 }
