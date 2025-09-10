@@ -7,7 +7,7 @@ export type Orientation = 'horizontal' | 'vertical';
   selector: 'rui-divider',
   standalone: true,
   imports: [CommonModule],
-  template: '', 
+  template: '',
   styleUrls: ['./divider.scss'],
   encapsulation: ViewEncapsulation.None,
   changeDetection: ChangeDetectionStrategy.OnPush,

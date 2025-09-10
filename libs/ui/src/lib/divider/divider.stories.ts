@@ -47,21 +47,21 @@ type Story = StoryObj<DividerStoryArgs>;
  */
 export const Default: Story = {
   render: (args) => ({
-    props: args,
+    props: { args },
     // A simple container to demonstrate both orientations effectively
     template: `
       <div style="
-        display: flex; 
-        width: 100%; 
-        height:  100vh; 
+        display: flex;
+        width: 100%;
+        height: 4rem;
         justify-content: center;
         align-items: center;
         font-family: sans-serif;
         gap: 1rem;
-        flex-direction: {{ orientation === 'vertical' ? 'row' : 'column' }};
+        flex-direction: {{ args.orientation === 'vertical' ? 'row' : 'column' }};
       ">
         <span>First Section</span>
-        <rui-divider [orientation]="orientation"></rui-divider>
+        <rui-divider [orientation]="args.orientation"></rui-divider>
         <span>Second Section</span>
       </div>
     `,
