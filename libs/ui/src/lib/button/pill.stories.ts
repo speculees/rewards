@@ -1,13 +1,13 @@
 import { Meta, StoryObj, moduleMetadata } from '@storybook/angular';
-import { Color, Variant } from './button';
+import { Color } from './button';
 import { PillComponent } from './pill';
 import { IconComponent } from '../icon/icon';
 
 // Define a type for Storybook args that extends the component inputs
 type ButtonStoryArgs = {
   color: Color;
-  variant: Variant;
   disabled: boolean;
+  selected: boolean;
   label: string;  // Storybook-only property for content
 };
 
@@ -16,17 +16,13 @@ const meta: Meta<ButtonStoryArgs> = {
   component: PillComponent,
   args: {
     color: 'primary',
-    variant: 'contained',
-    label: 'Text',
+    selected: false,
+    label: '£23.28',
   },
   argTypes: {
     color: {
       control: 'radio',
-      options: ['primary', 'black', 'white'],
-    },
-    variant: {
-      control: 'radio',
-      options: ['contained', 'outlined', 'text'],
+      options: ['primary', 'inverted'],
     },
     disabled: {
       control: 'boolean',
@@ -50,10 +46,8 @@ export const Pill: Story = {
       <button ruiPill
         [color]="args.color"
         [disabled]="args.disabled"
-        [variant]="args.variant">
-        <span ruiIcon></span>
+        [selected]="args.selected">
         ${args.label}
-        <span ruiIcon></span>
       </button>
     `,
   }),
