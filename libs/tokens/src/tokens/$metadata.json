@@ -1,8 +1,8 @@
 {
   "tokenSetOrder": [
-    "brand-default/Mode 1",
-    "tokens-modes/default",
-    "tokens-modes/natwest",
-    "brand-natwest/Mode 1"
+    "_brand-default/Mode 1",
+    "modes/default",
+    "modes/natwest",
+    "_brand-natwest/Mode 1"
   ]
 }

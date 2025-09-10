@@ -3,17 +3,17 @@
     "id": "default",
     "name": "Default",
     "selectedTokenSets": {
-      "brand-default/Mode 1": "source",
-      "tokens-modes/default": "enabled"
+      "_brand-default/Mode 1": "source",
+      "modes/default": "enabled"
     }
   },
   {
     "id": "natwest",
     "name": "Natwest",
     "selectedTokenSets": {
-      "tokens-modes/natwest": "enabled",
-      "brand-natwest/Mode 1": "source",
-      "brand-default/Mode 1": "source"
+      "modes/natwest": "enabled",
+      "_brand-natwest/Mode 1": "source",
+      "_brand-default/Mode 1": "source"
     }
   }
 ]
