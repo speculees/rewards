@@ -1,7 +1,7 @@
 import { Component, Directive, Input, ViewEncapsulation } from '@angular/core';
 
 export type Variant = 'outlined' | 'contained' | 'text';
-export type Color = 'primary' | 'black' | 'white';
+export type Color = 'primary' | 'inverted';
 
 @Directive({
   selector: '[ruiVariant]',
@@ -19,8 +19,7 @@ export class VariantDirective {
   selector: '[ruiColor]',
   host: {
     '[class.rui-color--primary]': 'color === "primary"',
-    '[class.rui-color--black]': 'color === "black"',
-    '[class.rui-color--white]': 'color === "white"',
+    '[class.rui-color--inverted]': 'color === "inverted"',
   },
 })
 export class ColorDirective {
