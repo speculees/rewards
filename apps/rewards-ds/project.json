@@ -5,6 +5,11 @@
   "prefix": "app",
   "sourceRoot": "apps/rewards-ds/src",
   "tags": [],
+  "cli": {
+    "cache": {
+      "enabled": false
+    }
+  },
   "targets": {
     "build": {
       "executor": "@angular/build:application",
@@ -103,5 +108,6 @@
         "spa": true
       }
     }
-  }
+  },
+  "implicitDependencies": ["ui", "tokens"]
 }

@@ -32,9 +32,6 @@ importers:
       '@rewards-ds/ui':
         specifier: link:libs/ui
         version: link:libs/ui
-      qrcode:
-        specifier: ^1.5.4
-        version: 1.5.4
       rxjs:
         specifier: ~7.8.0
         version: 7.8.2
@@ -210,6 +207,9 @@ importers:
       '@angular/core':
         specifier: ^20.1.0
         version: 20.1.8(@angular/compiler@20.1.8)(rxjs@7.8.2)(zone.js@0.15.1)
+      qrcode:
+        specifier: ^1.5.4
+        version: 1.5.4
     devDependencies:
       '@storybook/addon-a11y':
         specifier: ^9.1.1

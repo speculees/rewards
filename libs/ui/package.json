@@ -6,7 +6,8 @@
   "peerDependencies": {
     "@angular/animations": "^20.1.0",
     "@angular/common": "^20.1.0",
-    "@angular/core": "^20.1.0"
+    "@angular/core": "^20.1.0",
+    "qrcode": "^1.5.4"
   },
   "devDependencies": {
     "@storybook/addon-a11y": "^9.1.1",
