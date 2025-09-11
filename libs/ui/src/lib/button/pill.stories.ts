@@ -48,6 +48,7 @@ export const Pill: Story = {
         [disabled]="args.disabled"
         [selected]="args.selected">
         ${args.label}
+        <span ruiIcon>coin_stack</span>
       </button>
     `,
   }),

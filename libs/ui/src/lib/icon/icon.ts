@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation } from '@angular/core';
+import { Component, HostBinding, Input, ViewEncapsulation } from '@angular/core';
 
 @Component({
   selector: 'rui-icon, [ruiIcon]',
@@ -6,6 +6,11 @@ import { Component, ViewEncapsulation } from '@angular/core';
   template: '<ng-content></ng-content>',
   encapsulation: ViewEncapsulation.None,
   standalone: true,
-  host: { class: 'rui-icon' },
+  host: { class: 'rui-icons' },
 })
-export class IconComponent {}
+export class IconComponent {
+
+  @Input()
+  @HostBinding('style.font-size')
+  size = '1em';
+}

@@ -95,7 +95,7 @@ export const InputWithIcon: Story = {
           [placeholder]="args.placeholder"
           [value]="args.value"
         />
-        <span ruiIcon></span>
+        <rui-icon size="1.75rem">x</rui-icon>
       </rui-input>
     `,
   }),
