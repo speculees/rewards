@@ -1,0 +1,19 @@
+.rui-pill {
+  cursor: pointer;
+  display: flex;
+  padding: var(--sds-size-space-200, .5rem) var(--sds-size-space-300, .75rem);
+  gap: var(--sds-size-space-200, .5rem);
+  justify-content: center;
+  align-items: center;
+
+  /* body/small */
+  font-family: var(--typography-body-small-font-family, Inter);
+  font-size: var(--typography-body-small-font-size, .75rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: var(--typography-body-small-letter-spacing, 0);
+
+  &.rui-pill--rounded {
+    border-radius: var(--size-radius-chip-interactive, 9999px);
+  }
+}
