@@ -1,0 +1,133 @@
+
+@mixin underline() {
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: 10%; /* 1.4px */
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+}
+
+.rui-typography {
+/// Base Variants
+  font-family: var(--typography-body-base-font-family, Inter);
+  letter-spacing: var(--typography-body-base-letter-spacing, 0);
+  color: inherit;
+
+  @at-root {
+    h1#{&}, h2#{&}, h3#{&}, h4#{&}, h5#{&}, h6#{&} {
+      margin: 0;
+      font-family: var(--typography-title-hero-font-family, Inter);
+      letter-spacing: var(--typography-title-page-letter-spacing, 0);
+    }
+
+    h1#{&}, h2#{&} {
+      font-size: var(--typography-title-hero-font-size, 2em);
+      font-weight: 700;
+    }
+
+    h3#{&}, h4#{&} {
+      font-size: var(--typography-title-page-font-size, 1.625em);
+      font-weight: 600;
+    }
+
+    h5#{&}, h6#{&} {
+      font-size: var(--typography-heading-font-size, 1.5em);
+      font-weight: 500;
+    }
+
+    a#{&} {
+      @include underline();
+    }
+  }
+
+  /// Base Weights
+
+  &--regular {
+    font-weight: 400;
+  }
+
+  &--bold {
+    font-weight: 600;
+  }
+
+  /// Variants
+
+  &-title-hero {
+    font-family: var(--typography-title-hero-font-family, Inter);
+    font-size: var(--typography-title-hero-font-size, 2em);
+    letter-spacing: var(--typography-title-hero-letter-spacing, 0);
+    font-weight: 700;
+  }
+
+  &-title-page {
+    font-family: var(--typography-heading-font-family, Inter);
+    font-size: var(--typography-title-page-font-size, 1.625em);
+    letter-spacing: var(--typography-title-page-letter-spacing, 0);
+    font-weight: 700;
+  }
+
+  &-subtitle {
+    font-family: var(--typography-subtitle-font-family, Inter);
+    font-size: var(--typography-subtitle-font-size, 1.625em);
+    letter-spacing: var(--typography-subtitle-letter-spacing, 0);
+    font-weight: 500;
+  }
+
+  &-heading {
+    font-family: var(--typography-heading-font-family, Inter);
+    font-size: var(--typography-heading-font-size, 1.5em);
+    letter-spacing: var(--typography-title-hero-letter-spacing, 0);
+    font-weight: 600;
+  }
+
+  &-subheading {
+    font-family: var(--typography-title-hero-font-family, Inter);
+    font-size: var(--typography-subheading-font-size, 1.25em);
+    letter-spacing: var(--typography-subheading-letter-spacing, 0);
+    font-weight: 500;
+  }
+
+  &-body-base {
+    font-family: var(--typography-body-base-font-family, Inter);
+    font-size: var(--typography-body-base-font-size, 1em);
+    letter-spacing: var(--typography-body-base-letter-spacing, 0);
+    font-weight: 400;
+  }
+
+  &-body-base-strong {
+    font-family: var(--typography-body-strong-font-family, Inter);
+    font-size: var(--typography-body-strong-font-size, 1em);
+    font-weight: 600;
+    letter-spacing: var(--typography-body-strong-letter-spacing, 0);
+  }
+
+  &-body-small {
+    font-size: var(--typography-body-small-font-size, .75em);
+    letter-spacing: var(--typography-body-small-letter-spacing, 0);
+    font-weight: 500;
+  }
+
+  &-body-small-strong {
+    font-size: var(--typography-body-small-strong-font-size, .75em);
+    letter-spacing: var(--typography-body-strong-letter-spacing, 0);
+    font-weight: 600;
+  }
+
+  &-body-link {
+    font-family: var(--typography-body-link-font-family, Inter);
+    font-size: var(--typography-body-link-font-size, .875em);
+    letter-spacing: var(--typography-body-link-letter-spacing, 0);
+    font-weight: 500;
+
+    @include underline();
+  }
+
+  &-body-emphasis {
+    font-family: var(--typography-body-emphasis-font-family, Inter);
+    font-size: var(--typography-body-emphasis-font-size, 1em);
+    letter-spacing: var(--typography-body-emphasis-letter-spacing, 0);
+    font-style: italic;
+    font-weight: 400;
+  }
+}
