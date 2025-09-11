@@ -5,6 +5,14 @@
   "projectType": "library",
   "tags": [],
   "targets": {
+    "build:icons": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "ligscrib ./src/icons/* --out-dir ./dist --name rui-icons --example",
+        "cwd": "{projectRoot}",
+        "forwardAllArgs": true
+      }
+    },
     "build:tokens": {
       "executor": "nx:run-commands",
       "options": {

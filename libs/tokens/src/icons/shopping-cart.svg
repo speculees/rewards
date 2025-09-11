@@ -1,3 +1,29 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M1 1H5L7.68 14.39C7.77144 14.8504 8.02191 15.264 8.38755 15.5583C8.75318 15.8526 9.2107 16.009 9.68 16H19.4C19.8693 16.009 20.3268 15.8526 20.6925 15.5583C21.0581 15.264 21.3086 14.8504 21.4 14.39L23 6H6M10 21C10 21.5523 9.55228 22 9 22C8.44772 22 8 21.5523 8 21C8 20.4477 8.44772 20 9 20C9.55228 20 10 20.4477 10 21ZM21 21C21 21.5523 20.5523 22 20 22C19.4477 22 19 21.5523 19 21C19 20.4477 19.4477 20 20 20C20.5523 20 21 20.4477 21 21Z" stroke="#101828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="shopping-cart.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#101828;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="M 1,0 A 1,1 0 0 0 0,1 1,1 0 0 0 1,2 h 3.1796875 l 2.5195312,12.585938 c 0.1373966,0.689718 0.5126225,1.310934 1.0605469,1.751953 C 8.3080092,16.779178 8.9954092,17.013497 9.6992188,17 h 9.6816402 c 0.703809,0.0135 1.391208,-0.220905 1.939453,-0.662109 0.548289,-0.44136 0.923468,-1.06341 1.060547,-1.753907 a 1.0001,1.0001 0 0 0 0.002,-0.0059 L 23.982422,6.1875 A 1.0001,1.0001 0 0 0 23,5 H 6.8203125 L 5.9804687,0.8046875 A 1.0001,1.0001 0 0 0 5,0 Z M 7.2207031,7 H 21.791016 l -1.371094,7.197266 c -0.046,0.229623 -0.171052,0.435151 -0.353516,0.582031 C 19.883251,14.926692 19.654713,15.004503 19.419922,15 a 1.0001,1.0001 0 0 0 -0.01953,0 H 9.6796875 a 1.0001,1.0001 0 0 0 -0.019531,0 c -0.2347905,0.0045 -0.463468,-0.07339 -0.6464844,-0.220703 -0.1829085,-0.147221 -0.307755,-0.35358 -0.3535156,-0.583984 a 1.0001,1.0001 0 0 0 0,-0.002 z M 9,19 c -1.0927064,0 -2,0.907269 -2,2 0,1.092731 0.9072936,2 2,2 1.092706,0 2,-0.907269 2,-2 0,-1.092731 -0.907294,-2 -2,-2 z m 11,0 c -1.092707,0 -2,0.907293 -2,2 0,1.092707 0.907293,2 2,2 1.092707,0 2,-0.907293 2,-2 0,-1.092707 -0.907293,-2 -2,-2 z"
+     id="path1" />
 </svg>

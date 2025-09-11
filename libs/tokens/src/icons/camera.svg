@@ -1,4 +1,33 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M23 19C23 19.5304 22.7893 20.0391 22.4142 20.4142C22.0391 20.7893 21.5304 21 21 21H3C2.46957 21 1.96086 20.7893 1.58579 20.4142C1.21071 20.0391 1 19.5304 1 19V8C1 7.46957 1.21071 6.96086 1.58579 6.58579C1.96086 6.21071 2.46957 6 3 6H7L9 3H15L17 6H21C21.5304 6 22.0391 6.21071 22.4142 6.58579C22.7893 6.96086 23 7.46957 23 8V19Z" stroke="#101828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12 17C14.2091 17 16 15.2091 16 13C16 10.7909 14.2091 9 12 9C9.79086 9 8 10.7909 8 13C8 15.2091 9.79086 17 12 17Z" stroke="#101828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="camera.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#101828;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="M 9,2 A 1.0001,1.0001 0 0 0 8.1679688,2.4453125 L 6.4648437,5 H 3 C 2.2047408,5 1.4412471,5.3165505 0.87890625,5.8789062 0.31655045,6.4412471 0,7.2047408 0,8 v 11 c 0,0.795244 0.31658979,1.558747 0.87890625,2.121094 C 1.4412554,21.683488 2.2047534,22 3,22 h 18 c 0.795232,0 1.558739,-0.316551 2.121094,-0.878906 C 23.683449,20.558739 24,19.795232 24,19 V 8 C 24,7.2047534 23.683488,6.4412554 23.121094,5.8789062 22.558747,5.3165898 21.795244,5 21,5 H 17.535156 L 15.832031,2.4453125 A 1.0001,1.0001 0 0 0 15,2 Z m 0.5351563,2 h 4.9296877 l 1.703125,2.5546875 A 1.0001,1.0001 0 0 0 17,7 h 4 c 0.265556,0 0.519178,0.1051252 0.707031,0.2929687 C 21.894837,7.4807596 22,7.7343866 22,8 v 11 c 0,0.265568 -0.105124,0.519186 -0.292969,0.707031 C 21.519186,19.894876 21.265568,20 21,20 H 3 C 2.7343866,20 2.4807596,19.894837 2.2929688,19.707031 2.1051252,19.519178 2,19.265556 2,19 V 8 C 2,7.7343992 2.1051645,7.4807679 2.2929688,7.2929687 2.4807679,7.1051645 2.7343992,7 3,7 H 7 A 1.0001,1.0001 0 0 0 7.8320312,6.5546875 Z"
+     id="path1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#101828;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="m 12,8 c -2.7495916,0 -5,2.250451 -5,5 0,2.749549 2.2504084,5 5,5 2.749561,0 5,-2.250439 5,-5 0,-2.749561 -2.250439,-5 -5,-5 z m 0,2 c 1.668639,0 3,1.331361 3,3 0,1.668639 -1.331361,3 -3,3 -1.668688,0 -3,-1.331349 -3,-3 0,-1.668651 1.331312,-3 3,-3 z"
+     id="path2" />
 </svg>

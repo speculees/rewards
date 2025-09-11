@@ -1,3 +1,29 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M7 11V7C7 5.67392 7.52678 4.40215 8.46447 3.46447C9.40215 2.52678 10.6739 2 12 2C13.3261 2 14.5979 2.52678 15.5355 3.46447C16.4732 4.40215 17 5.67392 17 7V11M5 11H19C20.1046 11 21 11.8954 21 13V20C21 21.1046 20.1046 22 19 22H5C3.89543 22 3 21.1046 3 20V13C3 11.8954 3.89543 11 5 11Z" stroke="#101828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="lock.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#101828;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="M 12,1 C 10.409073,1 8.8827541,1.6328589 7.7578125,2.7578125 6.6328538,3.8827592 6,5.4090893 6,7 v 3 H 5 c -1.6449915,0 -3,1.354975 -3,3 v 7 c 0,1.645025 1.3550085,3 3,3 h 14 c 1.645007,0 3,-1.354993 3,-3 v -7 c 0,-1.645007 -1.354993,-3 -3,-3 H 18 V 7 C 18,5.4090793 17.367154,3.8827546 16.242187,2.7578125 15.117294,1.632811 13.590927,1 12,1 Z m 0,2 c 1.061273,0 2.077819,0.4214965 2.828125,1.171875 C 15.578559,4.9222929 16,5.9387607 16,7 v 3 H 8 V 7 C 8,5.9387507 8.4214537,4.9222883 9.171875,4.171875 9.9222934,3.4214486 10.938727,3 12,3 Z m -7,9 h 2 10 2 c 0.564193,0 1,0.435807 1,1 v 7 c 0,0.564193 -0.435807,1 -1,1 H 5 C 4.4358515,21 4,20.564175 4,20 v -7 c 0,-0.564175 0.4358515,-1 1,-1 z"
+     id="path1" />
 </svg>

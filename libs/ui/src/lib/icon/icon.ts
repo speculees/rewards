@@ -3,7 +3,7 @@ import { Component, ViewEncapsulation } from '@angular/core';
 @Component({
   selector: 'rui-icon, [ruiIcon]',
   styleUrl: './icon.scss',
-  template: `<i class="icon icon-youtube"></i>`,
+  template: '<ng-content></ng-content>',
   encapsulation: ViewEncapsulation.None,
   standalone: true,
   host: { class: 'rui-icon' },

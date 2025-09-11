@@ -1,3 +1,29 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6M22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6M22 6L12 13L2 6" stroke="#101828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="mail.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#101828;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="M 4,3 C 2.5822126,3 1.5495667,4.0831828 1.2441406,5.4140625 a 1,1 0 0 0 -0.0625,0.011719 1,1 0 0 0 0.017578,0.097656 C 1.1663959,5.6998034 1,5.8147408 1,6 v 12 c 0,1.645455 1.3545455,3 3,3 h 16 c 1.645455,0 3,-1.354545 3,-3 V 6 C 23,5.8922825 22.896077,5.827582 22.884766,5.7226562 A 1,1 0 0 0 22.818359,5.4257812 1,1 0 0 0 22.740234,5.375 C 22.419259,4.0652082 21.402699,3 20,3 Z m 0,2 h 16 c 0.395933,0 0.669742,0.2639726 0.832031,0.5957031 L 12,11.779297 3.1679688,5.5957031 C 3.3302576,5.2639726 3.6040669,5 4,5 Z m -1,2.9199219 8.425781,5.8984371 a 1.0001,1.0001 0 0 0 1.148438,0 L 21,7.9199219 V 18 c 0,0.554545 -0.445455,1 -1,1 H 4 C 3.4454545,19 3,18.554545 3,18 Z"
+     id="path1" />
 </svg>
