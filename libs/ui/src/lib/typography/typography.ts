@@ -1,5 +1,4 @@
 import { Component, HostBinding, Input, ViewEncapsulation } from '@angular/core';
-import { ColorDirective } from '../button/button';
 
 export type TypographyBaseWeight = 'regular' | 'bold';
 export type TypographyVariant = 'subtitle'
@@ -20,9 +19,6 @@ export type TypographyVariant = 'subtitle'
   styleUrl: './typography.scss',
   standalone: true,
   encapsulation: ViewEncapsulation.None,
-  hostDirectives: [
-    { directive: ColorDirective, inputs: ['color'] }
-  ]
 })
 export class TypographyComponent {
   @HostBinding('class')
@@ -30,7 +26,7 @@ export class TypographyComponent {
     let className = 'rui-typography';
 
     if (this.variant) {
-      className += ` rui-typography--${this.variant}`;
+      className += ` rui-typography-${this.variant}`;
     }
 
     if (this.weight === 'bold') {

@@ -12,6 +12,7 @@
 /// Base Variants
   font-family: var(--typography-body-base-font-family, Inter);
   letter-spacing: var(--typography-body-base-letter-spacing, 0);
+  color: inherit;
 
   @at-root {
     h1#{&}, h2#{&}, h3#{&}, h4#{&}, h5#{&}, h6#{&} {
@@ -126,6 +127,7 @@
     font-family: var(--typography-body-emphasis-font-family, Inter);
     font-size: var(--typography-body-emphasis-font-size, 1em);
     letter-spacing: var(--typography-body-emphasis-letter-spacing, 0);
+    font-style: italic;
     font-weight: 400;
   }
 }
