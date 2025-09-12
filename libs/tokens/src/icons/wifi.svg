@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="wifi.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#101828;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="M 12,4.0019531 C 7.8610916,4.0019531 3.8626954,5.5131235 0.7578125,8.25 A 1,1 0 0 0 0.66992187,9.6621094 1,1 0 0 0 2.0820313,9.75 C 4.8219884,7.3347965 8.3475484,6.0019531 12,6.0019531 c 3.652473,0 7.178035,1.3328475 9.917969,3.7480469 A 1,1 0 0 0 23.330078,9.6621094 1,1 0 0 0 23.240234,8.25 C 20.135368,5.5131194 16.138927,4.0019531 12,4.0019531 Z m 0.03906,5 c -2.8060072,0 -5.5235869,0.9834641 -7.679688,2.7792969 a 1,1 0 0 0 -0.1269531,1.408203 1,1 0 0 0 1.4082031,0.128906 c 1.7970389,-1.496767 4.0597042,-2.316406 6.398438,-2.316406 2.338766,0 4.603439,0.819659 6.40039,2.316406 A 1,1 0 0 0 19.847656,13.189453 1,1 0 0 0 19.720703,11.78125 C 17.564655,9.9853974 14.845096,9.0019531 12.039063,9.0019531 Z m -0.0332,4.9999999 c -1.452746,0 -2.8703908,0.451643 -4.0546871,1.292969 a 1,1 0 0 0 -0.2363282,1.394531 1,1 0 0 0 1.3945313,0.236328 c 0.8461036,-0.601073 1.858631,-0.923828 2.896484,-0.923828 1.037854,0 2.048433,0.322758 2.894532,0.923828 a 1,1 0 0 0 1.394531,-0.236328 1,1 0 0 0 -0.236328,-1.394531 c -1.184302,-0.84133 -2.599988,-1.292969 -4.052735,-1.292969 z M 12,19 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 0.0098 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z"
+     id="path1" />
+</svg>

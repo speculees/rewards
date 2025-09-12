@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="edit-2.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#101828;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="m 19,1.171875 c -0.502723,0 -1.000365,0.098647 -1.464844,0.2910156 -0.464534,0.1923918 -0.886698,0.474521 -1.242187,0.8300782 L 2.7929688,15.792969 a 1.0001,1.0001 0 0 0 -0.2578125,0.443359 l -1.5000001,5.5 a 1.0001,1.0001 0 0 0 1.2285157,1.228516 l 5.5,-1.5 A 1.0001,1.0001 0 0 0 8.2070313,21.207031 L 21.707031,7.7070312 C 22.062378,7.3516168 22.344705,6.9294852 22.537109,6.4648437 22.729649,6.0002023 22.828125,5.5026346 22.828125,5 c 0,-0.5026411 -0.09848,-1.0002087 -0.291016,-1.4648437 C 22.344707,3.0705211 22.062399,2.6483911 21.707031,2.2929688 21.351542,1.9374116 20.929378,1.6552824 20.464844,1.4628906 20.000365,1.2705219 19.502723,1.171875 19,1.171875 Z m 0,2 c 0.240077,0 0.477297,0.046761 0.699219,0.1386719 0.221866,0.091888 0.424039,0.2267415 0.59375,0.3964844 0.169832,0.1698576 0.304686,0.3720651 0.396484,0.5937499 0.09186,0.221685 0.138672,0.4589799 0.138672,0.6992188 0,0.2402254 -0.04681,0.4775402 -0.138672,0.6992187 -0.0918,0.2216786 -0.226631,0.4238645 -0.396484,0.59375 L 6.9804687,19.605469 3.4257813,20.574219 4.3945312,17.019531 17.707031,3.7070313 C 17.876742,3.5372884 18.078915,3.4024351 18.300781,3.3105469 18.522703,3.2186356 18.759923,3.171875 19,3.171875 Z"
+     id="path1" />
+</svg>

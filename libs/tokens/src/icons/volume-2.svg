@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="volume-2.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#101828;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="M 11.433594,4.0996094 A 1.0001,1.0001 0 0 0 10.375,4.21875 L 5.6484375,8 H 2 A 1.0001,1.0001 0 0 0 1,9 v 6 a 1.0001,1.0001 0 0 0 1,1 H 5.6484375 L 10.375,19.78125 A 1.0001,1.0001 0 0 0 12,19 V 5 A 1.0001,1.0001 0 0 0 11.433594,4.0996094 Z m 6.929687,0.1230468 a 1,1 0 0 0 0,1.4140625 C 20.050789,7.3247491 20.998047,9.6131851 20.998047,12 c 0,2.386914 -0.947278,4.675343 -2.634766,6.363281 a 1,1 0 0 0 0,1.414063 1,1 0 0 0 1.414063,0 C 21.839256,17.714882 22.998047,14.916486 22.998047,12 c 0,-2.9164051 -1.158811,-5.7148141 -3.220703,-7.7773438 a 1,1 0 0 0 -1.414063,0 z M 10,7.0820312 V 16.917969 L 6.625,14.21875 A 1.0001,1.0001 0 0 0 6,14 H 3 V 10 H 6 A 1.0001,1.0001 0 0 0 6.625,9.78125 Z m 5.541016,0.3769532 a 1,1 0 0 0 -0.708985,0.2929687 1,1 0 0 0 0,1.4140625 c 0.750174,0.7503656 1.171875,1.7670704 1.171875,2.8281254 0,1.061174 -0.421711,2.077801 -1.171875,2.828125 a 1,1 0 0 0 0,1.414062 1,1 0 0 0 1.416016,0 c 1.124636,-1.124876 1.755859,-2.651562 1.755859,-4.242187 0,-1.590546 -0.631233,-3.1172735 -1.755859,-4.2421879 A 1,1 0 0 0 15.541016,7.4589844 Z"
+     id="path1" />
+</svg>

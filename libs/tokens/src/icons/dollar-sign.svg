@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="dollar-sign.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#101828;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="M 12,0 A 1,1 0 0 0 11,1 V 4 H 9.5 C 8.3069076,4 7.1619969,4.474709 6.3183594,5.3183594 5.474709,6.1619969 5,7.3069076 5,8.5 5,9.6930924 5.4747279,10.837983 6.3183594,11.681641 7.162016,12.525336 8.3069435,13 9.5,13 H 11 v 5 H 6 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 5 v 3 a 1,1 0 0 0 1,1 1,1 0 0 0 1,-1 v -3 h 1.5 c 1.193085,0 2.337979,-0.474697 3.181641,-1.318359 C 18.525303,17.837979 19,16.693085 19,15.5 19,14.306915 18.525303,13.162021 17.681641,12.318359 16.837979,11.474697 15.693085,11 14.5,11 H 13 V 6 h 4 A 1,1 0 0 0 18,5 1,1 0 0 0 17,4 H 13 V 1 A 1,1 0 0 0 12,0 Z M 9.5,6 H 11 v 5 H 9.5 C 8.8365365,11 8.2015053,10.736683 7.7324219,10.267578 7.2632933,9.7984353 7,9.1634276 7,8.5 7,7.8365724 7.2633122,7.2015244 7.7324219,6.7324219 8.2015244,6.2633122 8.8365724,6 9.5,6 Z m 3.5,7 h 1.5 c 0.663515,0 1.29844,0.263284 1.767578,0.732422 C 16.736716,14.20156 17,14.836485 17,15.5 17,16.163515 16.736716,16.79844 16.267578,17.267578 15.79844,17.736716 15.163515,18 14.5,18 H 13 Z"
+     id="path1" />
+</svg>

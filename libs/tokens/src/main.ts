@@ -36,7 +36,7 @@ const promises = themes.map((theme) => {
         files: [{
           destination,
           format: "css/variables",
-          filter: (token) => token.name.startsWith('_')
+          //filter: (token) => token.name.startsWith('_')
         }],
       }
     }

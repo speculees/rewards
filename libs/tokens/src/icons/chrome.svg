@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="chrome.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#101828;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="M 12,1 C 8.5372365,1 5.5728495,2.7101147 3.5546875,5.2207031 A 1,1 0 0 0 3.4492188,5.1933594 1,1 0 0 0 3.3671875,5.4980469 C 1.9758716,7.3404758 1,9.5197591 1,12 c 0,5.475573 4.0957213,9.832165 9.341797,10.664062 a 1,1 0 0 0 0.03906,0.142579 1,1 0 0 0 0.285157,-0.07617 C 11.123236,22.788679 11.527278,23 12,23 18.06325,23 23,18.06325 23,12 23,5.9367044 18.063244,1 12,1 Z m 0,2 c 3.087269,0 5.670891,1.6411535 7.291016,4 H 12 C 9.9453838,7 8.172718,8.2585505 7.40625,10.041016 L 5.2148437,6.2480469 C 6.8637928,4.3012918 9.2399926,3 12,3 Z M 3.9707031,8.0957031 7.6738281,14.5 a 1,1 0 0 0 0.1191406,0.03125 C 8.671658,15.978321 10.192815,17 12,17 c 0.230327,0 0.428098,-0.102258 0.650391,-0.132813 L 10.447266,20.6875 C 6.2394194,19.929914 3,16.430968 3,12 3,10.582045 3.3902785,9.287005 3.9707031,8.0957031 Z M 12,9 c 1.668651,0 3,1.331312 3,3 0,1.668639 -1.331361,3 -3,3 -1.668688,0 -3,-1.331349 -3,-3 0,-1.6687 1.3313,-3 3,-3 z m 3.890625,0 h 4.505859 C 20.733992,9.9472577 21,10.934685 21,12 c 0,4.750727 -3.688746,8.519248 -8.347656,8.869141 L 16.326172,14.5 a 1,1 0 0 0 -0.02734,-0.103516 C 16.705848,13.673881 17,12.88398 17,12 17,10.854984 16.544674,9.8454186 15.890625,9 Z"
+     id="path1" />
+</svg>

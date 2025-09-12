@@ -1,10 +1,16 @@
-import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, HostBinding, Input, ViewEncapsulation } from '@angular/core';
 
 @Component({
-  selector: '[ruiIcon]',
-  imports: [CommonModule],
-  templateUrl: './icon.html',
+  selector: 'rui-icon, [ruiIcon]',
   styleUrl: './icon.scss',
+  template: '<ng-content></ng-content>',
+  encapsulation: ViewEncapsulation.None,
+  standalone: true,
+  host: { class: 'rui-icons' },
 })
-export class IconComponent {}
+export class IconComponent {
+
+  @Input()
+  @HostBinding('style.font-size')
+  size = '1em';
+}

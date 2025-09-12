@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="zap-off.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <g
+     clip-path="url(#clip0_422_30276)"
+     id="g1">
+    <path
+       style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#101828;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+       d="m 0.29296875,0.29296875 a 1,1 0 0 0 0,1.41406245 L 6.6464844,8.0605469 2.2324219,13.359375 A 1.0001,1.0001 0 0 0 3,15 h 7.867188 l -0.859375,6.875 a 1.0001,1.0001 0 0 0 1.759765,0.765625 l 4.298828,-5.160156 6.226563,6.226562 a 1,1 0 0 0 1.414062,0 1,1 0 0 0 0,-1.414062 L 1.7070312,0.29296875 a 1,1 0 0 0 -1.41406245,0 z M 13.396484,1.0820312 A 1.0001,1.0001 0 0 0 12.230469,1.359375 L 9.8007813,4.28125 A 1,1 0 0 0 9.9296875,5.6894531 1,1 0 0 0 11.337891,5.5605469 l 0.25,-0.3007813 -0.169922,1.3671875 a 1,1 0 0 0 0.86914,1.1152344 1,1 0 0 0 1.115235,-0.8691406 l 0.589844,-4.75 A 1.0001,1.0001 0 0 0 13.396484,1.0820312 Z M 15.660156,9 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 3.203125 l -1.060547,1.269531 a 1,1 0 0 0 0.126953,1.408203 1,1 0 0 0 1.408204,-0.126953 l 2.429687,-2.910156 A 1.0001,1.0001 0 0 0 21,9 Z M 8.0664063,9.4804688 11.585938,13 H 5.1347656 Z M 12.960938,14.375 l 1.685546,1.685547 -2.230468,2.679687 z"
+       id="path1" />
+  </g>
+  <defs
+     id="defs1">
+    <clipPath
+       id="clip0_422_30276">
+      <rect
+         width="24"
+         height="24"
+         fill="white"
+         id="rect1" />
+    </clipPath>
+  </defs>
+</svg>

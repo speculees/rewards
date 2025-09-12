@@ -51,9 +51,9 @@ export const ActionButton: Story = {
         [color]="args.color"
         [disabled]="args.disabled"
         [variant]="args.variant">
-        <span ruiIcon></span>
+        <span ruiIcon>download</span>
         ${args.label}
-        <span ruiIcon></span>
+        <span ruiIcon>arrow_right</span>
       </button>
     `,
   }),
